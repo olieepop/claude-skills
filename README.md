@@ -6,6 +6,8 @@ to your inbox at 7:30am — hands-free via cron.
 
 Built as part of my [ai admin](https://github.com/olieepop/ai-admin) tooling.
 
+Note, it can be done by using cowork too. Just a spin to use my API for funsie. 
+
 ---
 
 ## What It Does
