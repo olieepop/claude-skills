@@ -4,7 +4,7 @@ A lightweight Python automation that fetches your Gmail inbox every morning,
 summarizes it using Claude (Anthropic), and delivers a prioritized to-do brief
 to your inbox at 7:30am — hands-free via cron.
 
-Built as part of my [marketing-science-portfolio](https://github.com/olieepop/marketing-science-portfolio) tooling.
+Built as part of my [ai admin](https://github.com/olieepop/ai-admin) tooling.
 
 ---
 
